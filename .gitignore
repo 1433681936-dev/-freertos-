@@ -1,0 +1,46 @@
+# Keil / ARMCC build output
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.lnp
+*.sct
+*.htm
+*.build_log.htm
+*.dep
+*.Bak
+
+# Keil user/session files
+*.uvguix.*
+*.uvgui.*
+*.uvopt
+*.uvgui
+
+# IDE/local tooling
+.vscode/
+.qoder/
+DebugConfig/
+
+# Generated reports and temporary inspection folders
+__docx_inspect/
+__report_build/
+__report_render/
+*.zip
+*.docx
+*.pdf
+
+# Generated images / local references
+vibe_images/
+ref_docs/
+*.png
+
+# OS files
+Thumbs.db
+desktop.ini
